@@ -8,7 +8,7 @@ MockBook is a social network that allows users to create posts and connect with 
 
 - profile: name, email, bio, profile picture
 - posts: text, image, video
-- friends: list of friends
+- friends (optional): list of friends
 
 ## DoctorApp
 
